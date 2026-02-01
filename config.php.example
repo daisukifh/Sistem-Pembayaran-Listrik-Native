@@ -1,0 +1,36 @@
+<?php
+/**
+ * Contoh File Konfigurasi Database
+ * 
+ * Salin file ini menjadi 'config.php' dan sesuaikan dengan pengaturan Anda
+ * File ini adalah template yang aman untuk dibagikan ke repository
+ */
+
+# URL aplikasi - ganti sesuai dengan alamat website Anda
+$url = 'http://localhost/webukku';
+
+# Konfigurasi Database
+$dbhost = 'localhost';          # Host database, biasanya 'localhost'
+$dbuser = 'root';               # Username database (ganti sesuai kebutuhan)
+$dbpass = '';                   # Password database (ganti sesuai kebutuhan)
+$dbname = 'listrikfikri';       # Nama database
+
+# Koneksi Database menggunakan MySQLi
+$koneksi = new mysqli($dbhost, $dbuser, $dbpass, $dbname);
+
+# Cek koneksi
+if ($koneksi->connect_error) {
+    die('Koneksi Database Gagal: ' . $koneksi->connect_error);
+}
+
+# Set charset untuk mencegah masalah encoding
+$koneksi->set_charset("utf8");
+
+# Clean URL
+$url = rtrim($url, '/');
+
+# Konfigurasi tambahan (opsional)
+ini_set('display_errors', 0);    # Set ke 1 untuk development, 0 untuk production
+date_default_timezone_set('Asia/Jakarta');
+
+?>

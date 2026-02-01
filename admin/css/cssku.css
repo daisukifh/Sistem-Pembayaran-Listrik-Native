@@ -1,0 +1,6 @@
+@charset "utf-8";
+/* CSS Document */
+.header{background:#000000; padding:20px; height:200px;}
+    .header a.judul{font-size:200%; color:#fff;}
+.content{background:#ddd; min-height:400px; padding:10px;}
+.footer{background:#333; padding:10px; color:#ccc;}

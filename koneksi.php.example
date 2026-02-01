@@ -1,0 +1,31 @@
+<?php
+/**
+ * Contoh File Koneksi Database
+ * 
+ * Salin file ini menjadi 'koneksi.php' dan sesuaikan dengan pengaturan Anda
+ * PENTING: Ganti fungsi mysql_* yang deprecated dengan mysqli atau PDO
+ */
+
+// ⚠️ PERINGATAN: Fungsi mysql_* sudah deprecated sejak PHP 5.5.0
+// Silakan gunakan MySQLi atau PDO sebagai gantinya
+
+// Contoh menggunakan MySQLi (direkomendasikan):
+$host = "localhost";
+$username = "root";
+$password = "";
+$database = "listrikfikri";
+
+$query = mysqli_connect($host, $username, $password, $database);
+
+if (!$query) {
+    die("Koneksi gagal: " . mysqli_connect_error());
+}
+
+// Set charset
+mysqli_set_charset($query, "utf8");
+
+// Untuk kompatibilitas dengan kode lama (tidak direkomendasikan):
+// $query = mysql_connect("localhost", "root", "");
+// mysql_select_db("listrikfikri", $query);
+
+?>
