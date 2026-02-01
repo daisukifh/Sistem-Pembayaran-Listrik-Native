@@ -137,14 +137,6 @@ INSERT INTO users (username, password, level) VALUES
 - [ ] Backup database otomatis
 - [ ] REST API endpoints
 
-## 🤝 Contributing
-
-1. Fork repository ini
-2. Buat branch untuk fitur baru (`git checkout -b feature/AmazingFeature`)
-3. Commit perubahan (`git commit -m 'Add some AmazingFeature'`)
-4. Push ke branch (`git push origin feature/AmazingFeature`)
-5. Buat Pull Request
-
 ## 📄 License
 
 Project ini adalah open source. Silakan gunakan dan modifikasi sesuai kebutuhan.
@@ -152,11 +144,3 @@ Project ini adalah open source. Silakan gunakan dan modifikasi sesuai kebutuhan.
 ## 👨‍💻 Developer
 
 - **GitHub**: [@daisukifh](https://github.com/daisukifh)
-
-## 📞 Support
-
-Jika Anda mengalami masalah atau memiliki pertanyaan, silakan buat issue di repository GitHub ini.
-
----
-
-⭐ **Jangan lupa untuk memberikan star pada repository ini jika bermanfaat!**
